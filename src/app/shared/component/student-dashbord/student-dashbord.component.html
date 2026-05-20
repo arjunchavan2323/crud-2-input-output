@@ -1,0 +1,8 @@
+<div class="row">
+    <div class="col-md-4">
+        <app-student-form (eventupdate)="onupdate($event)" [getstudentobj]="editstudentobj" (eventaddstudent)="onaddstudent($event)"></app-student-form>
+    </div>
+    <div class="col-md-8">
+     <app-student-table (eventaddedit)="oneditbtn($event)" (eventremove)="ondelete($event)" [getstudent]="studentArr"></app-student-table>
+    </div>
+</div>

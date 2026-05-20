@@ -1,0 +1,10 @@
+<!-- <p>getconform works!</p> -->
+
+
+<mat-card>
+    <h1>{{getmsg ||'Are You Sure Delete Data Db'}}</h1>
+   <div class="d-flex justify-content-between">
+     <button mat-raised-button color="primary" (click)="onclickbtn(true)">Yes</button>
+    <button mat-raised-button color="primary" (click)="onclickbtn(false)">No</button>
+   </div>
+</mat-card>

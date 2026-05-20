@@ -2,13 +2,31 @@ import { NgModule } from '@angular/core';
 import { BrowserModule } from '@angular/platform-browser';
 
 import { AppComponent } from './app.component';
+import { BrowserAnimationsModule } from '@angular/platform-browser/animations';
+import { TodoDashbordComponent } from './shared/component/todo-dashbord/todo-dashbord.component';
+import { TodoFormComponent } from './shared/component/todo-form/todo-form.component';
+import { TodoListComponent } from './shared/component/todo-list/todo-list.component';
+import { StudentDashbordComponent } from './shared/component/student-dashbord/student-dashbord.component';
+import { StudentFormComponent } from './shared/component/student-form/student-form.component';
+import { StudentTableComponent } from './shared/component/student-table/student-table.component';
+import { GetconformComponent } from './shared/component/getconform/getconform.component';
+import { materialmodal } from './shared/module/material';
 
 @NgModule({
   declarations: [
-    AppComponent
+    AppComponent,
+    TodoDashbordComponent,
+    TodoFormComponent,
+    TodoListComponent,
+    StudentDashbordComponent,
+    StudentFormComponent,
+    StudentTableComponent,
+    GetconformComponent
   ],
   imports: [
-    BrowserModule
+    BrowserModule,
+    BrowserAnimationsModule,
+    materialmodal
   ],
   providers: [],
   bootstrap: [AppComponent]
